@@ -1,0 +1,61 @@
+{
+  "device_name": "fw-core-01",
+  "export_timestamp": "2025-04-25T10:00:00Z",
+  "firewall_rules": [
+    {
+      "id": "1",
+      "order": 1,
+      "action": "ALLOW",
+      "src_ip": "10.0.1.0/24",
+      "dst_ip": "10.0.2.0/24",
+      "dst_port": 443,
+      "src_zone": "TRUST",
+      "hit_count": 4821,
+      "last_hit": "2025-04-24T22:00:00"
+    },
+    {
+      "id": "12",
+      "order": 2,
+      "action": "ALLOW",
+      "src_ip": "any",
+      "dst_ip": "10.0.0.1",
+      "dst_port": 22,
+      "src_zone": "WAN",
+      "hit_count": 3,
+      "last_hit": "2025-01-10T08:00:00"
+    },
+    {
+      "id": "23",
+      "order": 3,
+      "action": "ALLOW",
+      "src_ip": "192.168.10.0/24",
+      "dst_ip": "192.168.20.0/24",
+      "dst_port": 8080,
+      "src_zone": "TRUST",
+      "hit_count": 0,
+      "last_hit": null
+    },
+    {
+      "id": "47",
+      "order": 4,
+      "action": "ALLOW",
+      "src_ip": "any",
+      "dst_ip": "any",
+      "dst_port": null,
+      "src_zone": "TRUST",
+      "hit_count": 0,
+      "last_hit": null
+    },
+    {
+      "id": "99",
+      "order": 99,
+      "action": "ALLOW",
+      "src_ip": "any",
+      "dst_ip": "any",
+      "dst_port": null,
+      "src_zone": "ANY",
+      "hit_count": 999,
+      "last_hit": "2025-04-25T09:00:00"
+    }
+  ]
+}
